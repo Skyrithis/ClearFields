@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>ClearFields</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <DebugType>none</DebugType>
+
+    <!-- CHANGE this to your game folder (the one containing Roots of Pacha.exe) -->
+    <GameDir>C:\Program Files (x86)\Steam\steamapps\common\Roots of Pacha</GameDir>
+    <ManagedDir>$(GameDir)\Roots of Pacha_Data\Managed</ManagedDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="$(GameDir)\BepInEx\core\BepInEx.dll" Private="false" />
+    <Reference Include="$(ManagedDir)\UnityEngine*.dll" Private="false" />
+  </ItemGroup>
+
+</Project>

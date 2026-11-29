@@ -1,0 +1,10 @@
+# Build output
+bin/
+obj/
+*.dll
+
+# Visual Studio / editors
+.vs/
+*.user
+*.suo
+.vscode/
